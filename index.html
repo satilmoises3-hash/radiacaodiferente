@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia educativo sobre radiações ionizantes e não ionizantes, suas diferenças físicas, usos e efeitos na saúde.">
+  <meta name="theme-color" content="#12324a">
+  <title>Radiação sem Mistério | Guia educativo</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--navy:#12324a;--blue:#1d6687;--teal:#2e8b83;--ink:#1c2b36;--muted:#60717d;--paper:#fff;--soft:#f3f7f9;--line:#dce5e9;--amber:#d79a3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);line-height:1.68;background:#fff}a{color:var(--blue)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e5a93f;outline-offset:3px}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px;z-index:20}.skip:focus{left:8px}.top{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--navy);font-weight:600}.brand-mark{display:grid;place-items:center;background:var(--navy);color:#fff;width:34px;height:34px;border-radius:10px;font-family:Manrope;font-weight:800}.nav nav{display:flex;gap:25px}.nav nav a{text-decoration:none;color:#465965;font-size:.92rem}.nav nav a:hover{color:var(--blue)}.menu-btn{display:none;border:1px solid var(--line);background:white;padding:8px 12px;border-radius:8px;color:var(--navy)}.hero{background:linear-gradient(120deg,#f1f6f8,#fff 65%);padding:76px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.eyebrow{letter-spacing:.14em;font-size:.72rem;font-weight:700;color:var(--teal);margin:0 0 12px}.hero h1{font:800 clamp(2.3rem,5vw,4.1rem)/1.12 Manrope,sans-serif;letter-spacing:-.045em;color:var(--navy);margin:0 0 20px}.lead{font-size:1.13rem;color:#536773;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 12px}.btn{display:inline-block;text-decoration:none;border:0;border-radius:9px;padding:12px 18px;font:700 .92rem "DM Sans";cursor:pointer}.primary{background:var(--navy);color:white}.primary:hover{background:#204d69}.ghost{border:1px solid #b9cbd4;color:var(--navy);background:white}.light{background:#fff;color:var(--navy);margin-top:12px}.note,.small{font-size:.86rem;color:var(--muted)}.hero-art{height:310px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #9fc0cb;border-radius:50%;transform:rotate(-25deg)}.o1{width:310px;height:150px}.o2{width:260px;height:260px;border-style:dashed}.core{display:grid;place-items:center;width:125px;height:125px;border-radius:50%;background:var(--navy);color:white;font:700 1rem Manrope;box-shadow:0 20px 50px #12324a30}.particle{position:absolute;background:#fff;border:1px solid #c5d7de;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;color:var(--blue);font-weight:700}.p1{top:42px;left:25%}.p2{right:14%;top:100px}.p3{bottom:30px;left:40%}.wave{position:absolute;bottom:20px;right:2%;color:var(--teal);font-size:2rem;letter-spacing:4px}.section{padding:76px 0}.section h2,.wrap h2{font:700 clamp(1.8rem,3vw,2.5rem)/1.2 Manrope;color:var(--navy);letter-spacing:-.03em;margin:0 0 18px}.section h3{font:700 1.15rem Manrope;color:var(--navy);margin:25px 0 8px}.intro>p:not(.eyebrow){max-width:850px}.callout{background:#eef6f7;border-left:4px solid var(--teal);padding:18px 22px;border-radius:0 10px 10px 0;margin:25px 0}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.mini{padding:20px;border:1px solid var(--line);border-radius:12px}.mini h3{margin:8px 0}.symbol{font-size:2rem;color:var(--teal)}.band{background:var(--soft)}.two-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0}.type-card{padding:28px;border-radius:15px;background:white;border:1px solid var(--line)}.type-head{display:flex;justify-content:space-between;align-items:center}.pill{font-size:.7rem;letter-spacing:.12em;font-weight:800;padding:6px 10px;border-radius:20px;background:#edf3f7;color:var(--navy)}.big-symbol{font-size:2.4rem;color:var(--teal)}.type-card h3{font-size:1.35rem;margin:12px 0}.type-card ul{padding-left:20px}.type-card li{margin:6px 0}.spectrum{border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:25px}.spec-labels{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted);gap:10px}.spectrum-bar{display:grid;grid-template-columns:1.3fr 1.1fr 1.1fr .65fr .55fr .65fr .55fr;border-radius:8px;overflow:hidden;margin:13px 0}.spectrum-bar span{min-height:86px;display:grid;place-items:center;text-align:center;padding:7px;font-size:.75rem;font-weight:700;color:#17364a;background:#dcebf0;border-right:1px solid white}.spectrum-bar span:nth-child(4){background:#d5e5c8}.spectrum-bar span:nth-child(5){background:#f1dfbd}.spectrum-bar span:nth-child(6),.spectrum-bar span:nth-child(7){background:#d8dce8}.spectrum-key{display:flex;gap:20px;flex-wrap:wrap;font-size:.8rem}.key-non{color:var(--teal)}.key-ion{color:#6a5a91}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:white}table{border-collapse:collapse;width:100%;min-width:720px}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--line);vertical-align:top}thead th{background:#eaf1f4;color:var(--navy)}tbody th{width:18%;color:var(--navy);background:#fafcfc}tr:last-child td,tr:last-child th{border-bottom:0}.life-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.life-grid article,.educator{padding:22px;border:1px solid var(--line);border-radius:12px}.life-icon{font-size:1.7rem}.life-grid h3{margin:8px 0}.health-grid,.educator-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.health-grid article{background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.principles div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px}.principles b{color:var(--teal)}.caution{background:#fff8eb;border-color:var(--amber)}.units{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.units p{background:white;padding:16px;border-radius:9px;border:1px solid var(--line);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.facts article{display:flex;gap:15px;border-bottom:1px solid var(--line);padding:14px 0}.facts article>span{font:700 1.1rem Manrope;color:var(--teal)}.facts p{margin:0}.myths{display:grid;gap:10px;margin-top:25px}.myths details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 18px}.myths summary{cursor:pointer;padding:17px 28px 17px 0;font-weight:700;color:var(--navy);position:relative;list-style:none}.myths summary:after{content:"+";position:absolute;right:0;color:var(--teal);font-size:1.2rem}.myths details[open] summary:after{content:"−"}.myths details p{margin:0 0 18px;color:#526570}.educator-grid{margin-top:25px}.educator ul{padding-left:20px}.educator li{margin:8px 0}.activity{margin-top:30px;background:#f1f6f8;border-radius:14px;padding:25px;display:grid;grid-template-columns:.7fr 1.3fr;gap:25px}.activity h3{margin-top:0}.activity fieldset{border:0;border-bottom:1px solid #d6e1e6;padding:0 0 15px;margin:0 0 15px}.activity legend{font-weight:700;color:var(--navy);margin-bottom:10px}.activity label{display:block;margin:7px 0;font-size:.94rem}.activity input{accent-color:var(--teal);margin-right:8px}.quiz-result{font-weight:700;color:var(--teal)}.closing{background:var(--navy);color:#e7f0f4}.closing h2{color:white;max-width:750px}.closing p:not(.eyebrow){max-width:780px;color:#d0dfe6}.closing .eyebrow{color:#8bd1c6}.references ul{padding-left:20px}.references li{margin:9px 0}footer{background:#0b2436;color:#c6d5dc;padding:20px 0;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner a{color:#d3e8ed}
+@media(max-width:760px){.nav{height:64px}.menu-btn{display:block}.nav nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:15px 22px;flex-direction:column;gap:13px}.nav nav.open{display:flex}.hero{padding:50px 0}.hero-grid{grid-template-columns:1fr;gap:10px}.hero-art{height:230px;max-width:400px;width:100%;margin:auto}.o1{width:260px}.o2{width:210px;height:210px}.section{padding:55px 0}.two-cards,.health-grid,.educator-grid,.activity{grid-template-columns:1fr}.life-grid{grid-template-columns:1fr 1fr}.principles,.units{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.spectrum-bar span{font-size:.62rem;min-height:76px;padding:4px}.spec-labels{font-size:.65rem}}@media(max-width:430px){.wrap{width:min(100% - 30px,1100px)}.life-grid{grid-template-columns:1fr}.spectrum{padding:12px}.spectrum-bar span{writing-mode:vertical-rl;min-height:90px}.footer-inner{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Radiação sem Mistério, início"><span class="brand-mark">R</span><span>Radiação <b>sem Mistério</b></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="menu" aria-label="Navegação principal">
+      <a href="#conceito">Conceito</a><a href="#tipos">Tipos</a><a href="#saude">Saúde</a><a href="#mitos">Mitos</a><a href="#sala">Sala de aula</a>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio">
+ <div class="wrap hero-grid">
+  <div><p class="eyebrow">CIÊNCIA • FÍSICA • SAÚDE</p>
+   <h1>Radiação: energia em movimento, conhecimento em primeiro lugar.</h1>
+   <p class="lead">Nem toda radiação é igual — e nem toda exposição representa o mesmo risco. Entenda o que muda quando a energia é capaz de ionizar a matéria, onde encontramos cada tipo e como avaliar seus efeitos com equilíbrio.</p>
+   <div class="actions"><a class="btn primary" href="#conceito">Começar a explorar</a><a class="btn ghost" href="#comparacao">Ver comparação</a></div>
+   <p class="note">Material educativo. Não substitui orientação de profissionais de saúde ou de proteção radiológica.</p>
+  </div>
+  <div class="hero-art" role="img" aria-label="Ilustração abstrata de ondas eletromagnéticas e partículas"><div class="orbit o1"></div><div class="orbit o2"></div><div class="core">ENERGIA</div><span class="particle p1">α</span><span class="particle p2">β</span><span class="particle p3">γ</span><span class="wave">〰 〰 〰</span></div>
+ </div>
+</section>
+
+<section class="wrap intro section" id="conceito">
+ <p class="eyebrow">01 / FUNDAMENTOS</p><h2>O que é radiação?</h2>
+ <p>Radiação é a transferência de energia pelo espaço ou por um meio material. Ela pode se propagar como <strong>ondas eletromagnéticas</strong> (como luz e raios X) ou como <strong>partículas</strong> (como partículas alfa, beta e nêutrons).</p>
+ <div class="callout"><strong>A pergunta que separa os dois grandes grupos:</strong> a energia transportada é suficiente para retirar elétrons de átomos ou moléculas? Se sim, pode ocorrer <em>ionização</em>. Se não, trata-se de radiação não ionizante.</div>
+ <h3>O que significa ionizar?</h3><p>Um átomo normalmente tem cargas positivas no núcleo e elétrons ao redor. Quando recebe energia suficiente, pode perder ou ganhar elétrons e tornar-se um íon. Essa alteração química pode iniciar mudanças em moléculas — inclusive no DNA — dependendo da radiação, da dose e do tecido atingido.</p>
+ <div class="mini-grid"><article class="mini"><span class="symbol">− e⁻</span><h3>Ionização</h3><p>Energia suficiente para remover elétrons de átomos ou moléculas.</p></article><article class="mini"><span class="symbol">∿</span><h3>Excitação e aquecimento</h3><p>Radiações não ionizantes podem transferir energia, provocar excitação molecular e aquecimento, sem ionizar diretamente.</p></article></div>
+</section>
+
+<section class="band section" id="tipos"><div class="wrap">
+ <p class="eyebrow">02 / CLASSIFICAÇÃO</p><h2>Dois grupos, mecanismos diferentes</h2>
+ <div class="two-cards">
+  <article class="type-card ion"><div class="type-head"><span class="pill">IONIZANTE</span><span class="big-symbol">γ</span></div><h3>Energia capaz de ionizar</h3><p>Inclui raios X e gama, partículas alfa e beta e nêutrons. Pode alterar moléculas e danificar células; o risco depende das condições de exposição.</p><ul><li>Raios X: exames de imagem.</li><li>Gama: radioterapia e esterilização industrial.</li><li>Alfa e beta: emissões de certos radionuclídeos.</li></ul></article>
+  <article class="type-card non"><div class="type-head"><span class="pill">NÃO IONIZANTE</span><span class="big-symbol">∿</span></div><h3>Energia por fóton abaixo da ionização</h3><p>Inclui ondas de rádio, micro-ondas, infravermelho e luz visível. A radiação ultravioleta é não ionizante na classificação usual, mas pode causar danos fotoquímicos importantes.</p><ul><li>Rádio e Wi-Fi: comunicação.</li><li>Micro-ondas: aquecimento de alimentos.</li><li>Infravermelho: sensação de calor.</li><li>Visível: visão e iluminação.</li><li>Ultravioleta: bronzeamento, queimaduras e síntese de vitamina D.</li></ul></article>
+ </div>
+ <p class="small">A fronteira física depende da energia por fóton e do material. A classificação não é uma escala simples de “perigoso” e “inofensivo”.</p>
+</div></section>
+
+<section class="wrap section" id="espectro">
+ <p class="eyebrow">03 / ESPECTRO ELETROMAGNÉTICO</p><h2>Uma família de ondas</h2>
+ <p>No espectro eletromagnético, frequência e energia por fóton aumentam quando o comprimento de onda diminui. O desenho abaixo é esquemático e não está em escala.</p>
+ <div class="spectrum" aria-label="Espectro eletromagnético, da menor para a maior frequência"><div class="spec-labels"><span>Menor frequência / maior comprimento de onda</span><span>Maior frequência / menor comprimento de onda</span></div><div class="spectrum-bar"><span>Rádio</span><span>Micro-ondas</span><span>Infravermelho</span><span>Visível</span><span>UV</span><span>Raios X</span><span>Gama</span></div><div class="spectrum-key"><span class="key-non">● Predominantemente não ionizante</span><span class="key-ion">● Ionizante</span></div><p class="small">A região ultravioleta fica próxima da transição: UV de maior energia pode provocar danos fotoquímicos relevantes. Em materiais educativos, UV é normalmente agrupado entre as radiações não ionizantes.</p></div>
+ <h3>Ondas não são todas iguais</h3><p>Para uma onda eletromagnética, a energia de cada fóton é proporcional à frequência: <strong>E = h · f</strong>. Aqui, <em>h</em> é a constante de Planck e <em>f</em> é a frequência. A intensidade total também importa: muitos fótons de baixa energia podem transferir energia ao tecido, mesmo sem ionização.</p>
+</section>
+
+<section class="section soft" id="comparacao"><div class="wrap">
+ <p class="eyebrow">04 / COMPARAÇÃO DIRETA</p><h2>O que muda na prática?</h2>
+ <div class="table-wrap"><table><thead><tr><th>Aspecto</th><th>Ionizante</th><th>Não ionizante</th></tr></thead><tbody>
+ <tr><th>Mecanismo principal</th><td>Pode remover elétrons e formar íons.</td><td>Não tem energia por fóton suficiente para ionizar diretamente; pode excitar moléculas e aquecer.</td></tr>
+ <tr><th>Exemplos</th><td>Raios X, gama, alfa, beta, nêutrons.</td><td>Rádio, Wi-Fi, micro-ondas, infravermelho, luz visível e UV.</td></tr>
+ <tr><th>Usos</th><td>Diagnóstico, radioterapia, pesquisa, indústria.</td><td>Comunicação, aquecimento, iluminação, sensores e tratamentos específicos.</td></tr>
+ <tr><th>Possíveis efeitos</th><td>Dano ao DNA e tecidos; em doses elevadas, reações teciduais; aumento de risco de câncer.</td><td>Aquecimento; UV pode causar queimaduras, envelhecimento da pele e câncer; lasers intensos podem lesar olhos e pele.</td></tr>
+ <tr><th>Proteção</th><td>Justificar o uso, otimizar a exposição, controlar tempo, distância e blindagem.</td><td>Seguir limites e instruções do equipamento; proteção solar contra UV; evitar olhar para fontes intensas.</td></tr>
+ </tbody></table></div>
+ <p class="small">A tabela resume tendências, não substitui a avaliação de uma fonte específica. Tipo, frequência, intensidade, duração, distância e sensibilidade individual alteram o cenário.</p>
+</div></section>
+
+<section class="wrap section" id="fontes">
+ <p class="eyebrow">05 / ONDE ENCONTRAMOS?</p><h2>Radiação no cotidiano</h2>
+ <div class="life-grid">
+  <article><span class="life-icon">☀</span><h3>Sol</h3><p>Emite luz visível, infravermelho e ultravioleta. A luz permite enxergar; o infravermelho está associado ao aquecimento; o UV exige proteção adequada.</p></article>
+  <article><span class="life-icon">🩻</span><h3>Radiografia</h3><p>Raios X atravessam o corpo de forma diferente conforme os tecidos, permitindo formar imagens. O exame deve ser solicitado quando há benefício clínico esperado.</p></article>
+  <article><span class="life-icon">📶</span><h3>Celular e Wi-Fi</h3><p>Usam radiofrequência, uma forma de radiação não ionizante. O principal mecanismo estabelecido em níveis suficientemente altos é o aquecimento.</p></article>
+  <article><span class="life-icon">🍲</span><h3>Forno de micro-ondas</h3><p>Micro-ondas fazem moléculas polares, especialmente água, movimentarem-se e transferirem energia térmica ao alimento. Não tornam a comida radioativa.</p></article>
+  <article><span class="life-icon">🏔</span><h3>Radiação natural</h3><p>Raios cósmicos, materiais naturais no solo e gás radônio contribuem para a exposição de fundo. Os níveis variam conforme o local.</p></article>
+  <article><span class="life-icon">🏥</span><h3>Medicina nuclear e radioterapia</h3><p>Radiofármacos ajudam a observar funções do organismo; a radioterapia usa radiação cuidadosamente planejada para tratar tumores.</p></article>
+ </div>
+</section>
+
+<section class="band section" id="saude"><div class="wrap">
+ <p class="eyebrow">06 / SAÚDE E SEGURANÇA</p><h2>Risco depende da exposição — não apenas do nome</h2>
+ <p>Para avaliar efeitos, especialistas consideram o tipo de radiação, a dose, a taxa de dose, a região do corpo, o tempo de exposição e a via de contato. Uma radiografia médica, a luz do Sol e uma fonte radioativa intensa são situações muito diferentes.</p>
+ <div class="health-grid">
+  <article><h3>Ionizante: o que pode acontecer?</h3><p>Em doses altas, pode causar reações teciduais como vermelhidão, queimaduras, queda de cabelo e, em exposições muito elevadas, síndrome aguda da radiação. Em doses menores, pode haver aumento probabilístico do risco de câncer ao longo da vida; isso não significa que a doença ocorrerá.</p></article>
+  <article><h3>Não ionizante: quais cuidados?</h3><p>Radiofrequências e micro-ondas podem aquecer tecidos em intensidades suficientemente altas. A radiação UV pode causar queimaduras, envelhecimento da pele, danos oculares e câncer. Luzes e lasers intensos também podem lesar a retina ou a pele.</p></article>
+ </div>
+ <h3>Três princípios de proteção radiológica</h3>
+ <div class="principles"><div><b>01 · Tempo</b><p>Reduzir o tempo de exposição desnecessária.</p></div><div><b>02 · Distância</b><p>Aumentar a distância da fonte quando possível.</p></div><div><b>03 · Blindagem</b><p>Usar barreiras apropriadas ao tipo de radiação.</p></div></div>
+ <div class="callout caution"><strong>Importante:</strong> não recuse um exame médico necessário por medo genérico de radiação. Converse com a equipe de saúde sobre indicação, alternativas e medidas de proteção. Profissionais seguem protocolos para que o benefício esperado supere o risco.</div>
+ <h3>Unidades que aparecem nas notícias</h3><div class="units"><p><strong>Becquerel (Bq):</strong> mede a atividade radioativa — uma transformação nuclear por segundo.</p><p><strong>Gray (Gy):</strong> mede a energia absorvida por unidade de massa.</p><p><strong>Sievert (Sv):</strong> considera fatores relacionados ao tipo de radiação e à sensibilidade dos tecidos para estimar efeitos biológicos.</p></div>
+</div></section>
+
+<section class="wrap section" id="curiosidades">
+ <p class="eyebrow">07 / VOCÊ SABIA?</p><h2>Curiosidades que ajudam a entender</h2>
+ <div class="facts"><article><span>01</span><p><strong>Você recebe radiação natural todos os dias.</strong> Ela vem, por exemplo, do espaço, do solo, dos alimentos e do radônio presente no ambiente.</p></article><article><span>02</span><p><strong>Radioatividade e radiação não são sinônimos.</strong> Radioatividade é o processo de transformação espontânea de núcleos instáveis; radiação é a energia ou partícula emitida.</p></article><article><span>03</span><p><strong>Nem toda radiação ionizante atravessa tudo.</strong> Partículas alfa são barradas por uma folha de papel ou pela camada externa da pele, mas podem ser perigosas se o material emissor entrar no organismo.</p></article><article><span>04</span><p><strong>Raios X e raios gama são ambos ionizantes.</strong> Em geral, diferem pela origem: raios X estão ligados a processos envolvendo elétrons; raios gama, a transições nucleares.</p></article><article><span>05</span><p><strong>O forno de micro-ondas não “contamina” a comida.</strong> A energia é convertida em calor; não transforma os alimentos em fontes radioativas.</p></article><article><span>06</span><p><strong>Uma dose e uma taxa de dose não são a mesma coisa.</strong> Receber certa energia rapidamente ou ao longo de muito tempo pode produzir consequências diferentes.</p></article></div>
+</section>
+
+<section class="section soft" id="mitos"><div class="wrap">
+ <p class="eyebrow">08 / CHECAGEM DE INFORMAÇÃO</p><h2>Mitos vs. verdades</h2>
+ <div class="myths">
+  <details><summary>“Toda radiação causa câncer.”</summary><p><b>MITO.</b> O termo radiação inclui fenômenos muito diferentes. A radiação ionizante pode aumentar o risco de câncer conforme a dose; a UV também é carcinogênica. Já a radiofrequência de uso cotidiano não tem energia por fóton para ionizar átomos.</p></details>
+  <details><summary>“O celular emite radiação ionizante.”</summary><p><b>MITO.</b> Celulares usam ondas de radiofrequência não ionizantes. Isso não significa que qualquer intensidade seja irrelevante: normas limitam a exposição e equipamentos devem ser usados conforme as instruções.</p></details>
+  <details><summary>“Fazer uma radiografia deixa a pessoa radioativa.”</summary><p><b>MITO.</b> Uma radiografia convencional usa raios X produzidos pelo aparelho e não deixa material radioativo no corpo. Alguns procedimentos de medicina nuclear, por outro lado, utilizam radiofármacos e têm orientações próprias.</p></details>
+  <details><summary>“A radiação ultravioleta pode prejudicar a saúde.”</summary><p><b>VERDADE.</b> A exposição excessiva ao UV pode causar queimaduras, envelhecimento precoce, danos aos olhos e câncer de pele. Pequenas quantidades também participam da produção de vitamina D; o equilíbrio e a proteção importam.</p></details>
+  <details><summary>“A radiação do micro-ondas torna o alimento radioativo.”</summary><p><b>MITO.</b> O forno aquece o alimento por meio de micro-ondas não ionizantes. O cuidado é usar o aparelho em bom estado, com porta e vedação intactas, e recipientes adequados.</p></details>
+  <details><summary>“Radiação natural também existe.”</summary><p><b>VERDADE.</b> Há fontes naturais no solo, no ar, nos alimentos e no espaço. A existência de radiação de fundo não elimina a necessidade de controlar exposições adicionais.</p></details>
+ </div>
+</div></section>
+
+<section class="wrap section" id="sala">
+ <p class="eyebrow">09 / APRENDER E ENSINAR</p><h2>Espaço para professores e estudantes</h2>
+ <div class="educator-grid">
+  <article class="educator"><h3>Para professores</h3><ul><li>Comece perguntando onde a turma encontra radiação no cotidiano.</li><li>Use o espectro para relacionar frequência, comprimento de onda e energia por fóton.</li><li>Compare mecanismos físicos antes de discutir riscos.</li><li>Reforce que “perigo” depende da fonte, da exposição e do contexto.</li><li>Não realize demonstrações com fontes radioativas ou UV sem estrutura e supervisão apropriadas.</li></ul></article>
+  <article class="educator"><h3>Para estudantes</h3><ul><li>Explique ionização com suas próprias palavras.</li><li>Dê dois exemplos de cada grupo.</li><li>Ao ler uma notícia, procure dose, duração, distância e tipo de radiação.</li><li>Confira se a fonte é uma instituição científica ou de saúde reconhecida.</li><li>Não confunda “radioativo”, “irradiado” e “exposto à radiação”.</li></ul></article>
+ </div>
+ <div class="activity"><div><p class="eyebrow">ATIVIDADE RÁPIDA</p><h3>Teste o que você aprendeu</h3><p>Selecione uma resposta para cada pergunta e confira seu resultado.</p></div><form id="quiz">
+  <fieldset><legend>1. O que caracteriza a radiação ionizante?</legend><label><input type="radio" name="q1" value="a"> Ser sempre produzida por máquinas.</label><label><input type="radio" name="q1" value="b"> Ter energia suficiente para ionizar átomos ou moléculas.</label><label><input type="radio" name="q1" value="c"> Ser sempre visível.</label></fieldset>
+  <fieldset><legend>2. Qual exemplo é não ionizante?</legend><label><input type="radio" name="q2" value="a"> Raios X.</label><label><input type="radio" name="q2" value="b"> Raios gama.</label><label><input type="radio" name="q2" value="c"> Ondas de rádio.</label></fieldset>
+  <fieldset><legend>3. O que influencia o risco de uma exposição?</legend><label><input type="radio" name="q3" value="a"> Tipo, dose, duração e região exposta.</label><label><input type="radio" name="q3" value="b"> Apenas o nome da radiação.</label><label><input type="radio" name="q3" value="c"> Apenas a cor do equipamento.</label></fieldset>
+  <button class="btn primary" type="submit">Corrigir respostas</button><p id="quiz-result" class="quiz-result" role="status" aria-live="polite"></p>
+ </form></div>
+</section>
+
+<section class="section closing"><div class="wrap"><p class="eyebrow">PARA CONCLUIR</p><h2>Conhecimento é a melhor proteção contra o alarmismo.</h2><p>Radiação é parte do mundo natural e também uma ferramenta importante da ciência. Distinguir os mecanismos, compreender as doses e respeitar as orientações de segurança permite aproveitar seus benefícios e reduzir riscos reais.</p><a class="btn light" href="#inicio">Voltar ao início ↑</a></div></section>
+
+<section class="wrap section references" id="fontes-confiaveis"><p class="eyebrow">LEITURA E FONTES</p><h2>Consulte fontes confiáveis</h2>
+<ul>
+<li><a href="https://www.who.int/health-topics/radiation" target="_blank" rel="noopener">Organização Mundial da Saúde (OMS) — Radiation</a></li>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects" target="_blank" rel="noopener">OMS — Ionizing radiation and health effects</a></li>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation" target="_blank" rel="noopener">OMS — Ultraviolet radiation</a></li>
+<li><a href="https://www.iaea.org/resources/rpop" target="_blank" rel="noopener">Agência Internacional de Energia Atômica — Radiation Protection of Patients</a></li>
+</ul><p class="small">Conteúdo de divulgação científica, revisado para fins educacionais. Consulte as fontes para aprofundamento e atualizações.</p></section>
+</main>
+<footer><div class="wrap footer-inner"><span>Radiação sem Mistério</span><span>Projeto educativo • Física e saúde</span><a href="#inicio">Início ↑</a></div></footer>
+<script>
+const menuButton=document.querySelector('.menu-btn');const menu=document.querySelector('#menu');
+menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+document.querySelector('#quiz').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'b',q2:'c',q3:'a'};let score=0;Object.entries(answers).forEach(([q,a])=>{if(new FormData(e.currentTarget).get(q)===a)score++;});const result=document.querySelector('#quiz-result');result.textContent=`Você acertou ${score} de 3 questões. ${score===3?'Excelente! Você compreendeu os conceitos centrais.':score===2?'Muito bem! Revise a questão que ficou faltando.':'Vale revisar os tópicos e tentar novamente.'}`;});
+
+</script>
+</body></html>
